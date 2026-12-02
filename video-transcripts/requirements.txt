@@ -10,7 +10,7 @@ anyio==4.14.2
     # via
     #   httpx2
     #   openai
-certifi==2026.7.22
+certifi==2026.10.18
     # via requests
 cffi==2.1.0
     # via cryptography
